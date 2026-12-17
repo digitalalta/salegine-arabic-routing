@@ -1,0 +1,338 @@
+[
+  {
+    "sector": "Wholesale",
+    "en": "Please quote 20 boxes for delivery to Dubai.",
+    "ar": "أريد عرض سعر لتوصيل 20 صندوقا إلى دبي",
+    "correction": "التوصيل إلى الشارقة بدل دبي",
+    "ref": "PO-641"
+  },
+  {
+    "sector": "Wholesale",
+    "en": "Please quote 10 boxes.",
+    "ar": "أريد عرض سعر لعشرة صناديق",
+    "correction": "أريد عشرين صندوقا",
+    "ref": "WAREHOUSE-7"
+  },
+  {
+    "sector": "Wholesale",
+    "en": "Please send the order today.",
+    "ar": "أرسل الطلب اليوم",
+    "correction": "غدا",
+    "ref": "ORDER-2026"
+  },
+  {
+    "sector": "Retail",
+    "en": "Send the blue shirt.",
+    "ar": "أرسل القميص الأزرق",
+    "correction": "أريد الأحمر",
+    "ref": "SKU-15"
+  },
+  {
+    "sector": "Retail",
+    "en": "Please deliver to my home.",
+    "ar": "التوصيل إلى منزلي",
+    "correction": "استلام من الفرع",
+    "ref": "PICKUP-63"
+  },
+  {
+    "sector": "Retail",
+    "en": "Please ship both items.",
+    "ar": "أرسل القطعتين",
+    "correction": "قطعة واحدة",
+    "ref": "CUSTOMERORDER-6"
+  },
+  {
+    "sector": "Hospitality",
+    "en": "One room, please.",
+    "ar": "غرفة واحدة من فضلك",
+    "correction": "غرفتان",
+    "ref": "BOOKING-752"
+  },
+  {
+    "sector": "Hospitality",
+    "en": "Please book two rooms.",
+    "ar": "أريد حجز غرفتين",
+    "correction": "ألغ غرفة واحدة فقط",
+    "ref": "RES-19"
+  },
+  {
+    "sector": "Hospitality",
+    "en": "My arrival is on Friday.",
+    "ar": "وصولي يوم الجمعة",
+    "correction": "السبت",
+    "ref": "HOTEL-77"
+  },
+  {
+    "sector": "Clinic reception",
+    "en": "Please book a morning appointment.",
+    "ar": "أريد موعدا صباحيا",
+    "correction": "بعد الظهر",
+    "ref": "APPT-72"
+  },
+  {
+    "sector": "Clinic reception",
+    "en": "Please confirm my appointment.",
+    "ar": "أرجو تأكيد موعدي",
+    "correction": "تأجيل",
+    "ref": "VISIT-33"
+  },
+  {
+    "sector": "Clinic reception",
+    "en": "I would like to move my booking to Tuesday.",
+    "ar": "أريد تغيير الموعد إلى الثلاثاء",
+    "correction": "الخميس",
+    "ref": "APPOINTMENT-29"
+  },
+  {
+    "sector": "Wholesale",
+    "en": "Pack in crates",
+    "ar": "عبئها في صناديق",
+    "correction": "أكياس",
+    "ref": "PACK-7"
+  },
+  {
+    "sector": "Wholesale",
+    "en": "Quote in dollars",
+    "ar": "أريد السعر بالدولار",
+    "correction": "بالدرهم",
+    "ref": "QUOTE-42"
+  },
+  {
+    "sector": "Wholesale",
+    "en": "Deliver to the shop",
+    "ar": "أرسلها إلى المتجر",
+    "correction": "إلى المستودع",
+    "ref": "SHIPMENT-10"
+  },
+  {
+    "sector": "Retail",
+    "en": "I need a large size",
+    "ar": "أريد مقاسا كبيرا",
+    "correction": "صغير",
+    "ref": "SIZE-1"
+  },
+  {
+    "sector": "Retail",
+    "en": "Gift wrap it",
+    "ar": "غلفها كهدية",
+    "correction": "بدون تغليف",
+    "ref": "GIFT-33"
+  },
+  {
+    "sector": "Retail",
+    "en": "I want a refund",
+    "ar": "أريد استرداد المبلغ",
+    "correction": "استبدال فقط",
+    "ref": "RETURNS-14"
+  },
+  {
+    "sector": "Hospitality",
+    "en": "Breakfast for one",
+    "ar": "فطور لشخص",
+    "correction": "لشخصين",
+    "ref": "DINING-2"
+  },
+  {
+    "sector": "Hospitality",
+    "en": "We need a taxi",
+    "ar": "نحتاج إلى سيارة أجرة",
+    "correction": "حافلة",
+    "ref": "TRANSFER-30"
+  },
+  {
+    "sector": "Hospitality",
+    "en": "I want a city view",
+    "ar": "أريد إطلالة على المدينة",
+    "correction": "إطلالة على البحر",
+    "ref": "ROOM-7"
+  },
+  {
+    "sector": "Clinic reception",
+    "en": "Book for Monday",
+    "ar": "احجز يوم الاثنين",
+    "correction": "الأربعاء",
+    "ref": "BOOK-3"
+  },
+  {
+    "sector": "Clinic reception",
+    "en": "Call me",
+    "ar": "اتصل بي",
+    "correction": "رسالة نصية",
+    "ref": "REMINDER-41"
+  },
+  {
+    "sector": "Clinic reception",
+    "en": "Book at the main branch",
+    "ar": "احجز في الفرع الرئيسي",
+    "correction": "فرع دبي",
+    "ref": "CLINIC-19"
+  },
+  {
+    "sector": "Logistics",
+    "en": "Pickup at noon",
+    "ar": "الاستلام ظهرا",
+    "correction": "مساء",
+    "ref": "PICKUP-1"
+  },
+  {
+    "sector": "Logistics",
+    "en": "One pallet",
+    "ar": "منصة واحدة",
+    "correction": "منصتان",
+    "ref": "LOAD-22"
+  },
+  {
+    "sector": "Logistics",
+    "en": "By road",
+    "ar": "عن طريق البر",
+    "correction": "جوا",
+    "ref": "AIR-7"
+  },
+  {
+    "sector": "Logistics",
+    "en": "Use gate one",
+    "ar": "استخدم البوابة الأولى",
+    "correction": "البوابة الثانية",
+    "ref": "GATE-4"
+  },
+  {
+    "sector": "Logistics",
+    "en": "Standard shipping",
+    "ar": "شحن عادي",
+    "correction": "سريع",
+    "ref": "EXPRESS-71"
+  },
+  {
+    "sector": "Logistics",
+    "en": "Drop at reception",
+    "ar": "اتركها في الاستقبال",
+    "correction": "عند الحارس",
+    "ref": "DROP-92"
+  },
+  {
+    "sector": "Property",
+    "en": "A studio",
+    "ar": "أريد استوديو",
+    "correction": "غرفتان",
+    "ref": "LISTING-4"
+  },
+  {
+    "sector": "Property",
+    "en": "Viewing on Thursday",
+    "ar": "المعاينة يوم الخميس",
+    "correction": "الجمعة",
+    "ref": "VIEW-72"
+  },
+  {
+    "sector": "Property",
+    "en": "For rent",
+    "ar": "للإيجار",
+    "correction": "للبيع",
+    "ref": "UNIT-2"
+  },
+  {
+    "sector": "Property",
+    "en": "With furniture",
+    "ar": "مع الأثاث",
+    "correction": "بدون أثاث",
+    "ref": "FLAT-77"
+  },
+  {
+    "sector": "Property",
+    "en": "Ground floor",
+    "ar": "الطابق الأرضي",
+    "correction": "الأول",
+    "ref": "FLOOR-8"
+  },
+  {
+    "sector": "Property",
+    "en": "Dubai Marina",
+    "ar": "دبي مارينا",
+    "correction": "وسط دبي",
+    "ref": "PROPERTY-2"
+  },
+  {
+    "sector": "Field service",
+    "en": "Repair the door",
+    "ar": "أصلح الباب",
+    "correction": "النافذة",
+    "ref": "JOB-32"
+  },
+  {
+    "sector": "Field service",
+    "en": "Visit tomorrow",
+    "ar": "الزيارة غدا",
+    "correction": "اليوم",
+    "ref": "VISIT-1"
+  },
+  {
+    "sector": "Field service",
+    "en": "Use side entrance",
+    "ar": "استخدم المدخل الجانبي",
+    "correction": "الرئيسي",
+    "ref": "ENTRANCE-3"
+  },
+  {
+    "sector": "Field service",
+    "en": "Install two units",
+    "ar": "ركب وحدتين",
+    "correction": "واحدة",
+    "ref": "WORK-5"
+  },
+  {
+    "sector": "Field service",
+    "en": "Call before arrival",
+    "ar": "اتصل قبل الوصول",
+    "correction": "أرسل رسالة",
+    "ref": "SERVICE-9"
+  },
+  {
+    "sector": "Field service",
+    "en": "Visit at nine",
+    "ar": "الزيارة في التاسعة",
+    "correction": "العاشرة",
+    "ref": "TIME-1"
+  },
+  {
+    "sector": "Business services",
+    "en": "Send a paper copy",
+    "ar": "أرسل نسخة ورقية",
+    "correction": "إلكترونية",
+    "ref": "DOCUMENT-7"
+  },
+  {
+    "sector": "Business services",
+    "en": "Meeting in person",
+    "ar": "اجتماع حضوري",
+    "correction": "عن بعد",
+    "ref": "MEETING-3"
+  },
+  {
+    "sector": "Business services",
+    "en": "Monthly report",
+    "ar": "تقرير شهري",
+    "correction": "أسبوعي",
+    "ref": "REPORT-9"
+  },
+  {
+    "sector": "Business services",
+    "en": "Quote for five users",
+    "ar": "عرض لخمسة مستخدمين",
+    "correction": "لعشرة",
+    "ref": "PLAN-42"
+  },
+  {
+    "sector": "Business services",
+    "en": "Send in English",
+    "ar": "أرسل بالإنجليزية",
+    "correction": "بالعربية",
+    "ref": "LANG-1"
+  },
+  {
+    "sector": "Business services",
+    "en": "Training on Tuesday",
+    "ar": "تدريب يوم الثلاثاء",
+    "correction": "الأحد",
+    "ref": "COURSE-6"
+  }
+]
